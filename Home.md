@@ -19,12 +19,12 @@ Dodatkowo, aplikacja integruje **Firebase** do zarządzania kontami użytkownik�
    git clone https://github.com/MarekBiz/Kanban.git
 
 2. Przejdź do katalogu projetku:
-```bash
-cd Kanban
+   ```bash
+   cd Kanban
 
 3. Zainstaluj zależnośći:
-```bash
-npm install
+   ```bash
+   npm install
 
 4. Przy zakładaniu konta na Firebase upewnij się, że zaktualizowałeś konfigurację w pliku firebase.js:
 -Znajdź sekcję firebaseConfig w pliku firebase.js.

@@ -44,15 +44,15 @@ Dodatkowo, aplikacja integruje **Firebase** do zarządzania kontami użytkownik�
 
 Aby uruchomić aplikację, użyj komendy:
 
-```bash
-npm run dev
+   ```bash
+   npm run dev
 
 ## Backend
 
 Aby uruchomić symulację backendu za pomocą Firebase Emulator, użyj komendy:
 
-```bash
-npm run fb-emulators
+   ```bash
+   npm run fb-emulators
 
 # Konfiguracja Firebase
 
@@ -62,15 +62,15 @@ npm run fb-emulators
 
 ### Przykładowa konfiguracja:
 
-```javascript
-const firebaseConfig = {
-  apiKey: "your-api-key",
-  authDomain: "your-auth-domain",
-  projectId: "your-project-id",
-  storageBucket: "your-storage-bucket",
-  messagingSenderId: "your-messaging-sender-id",
-  appId: "your-app-id"
-};
+   ```javascript
+   const firebaseConfig = {
+     apiKey: "your-api-key",
+     authDomain: "your-auth-domain",
+     projectId: "your-project-id",
+     storageBucket: "your-storage-bucket",
+     messagingSenderId: "your-messaging-sender-id",
+     appId: "your-app-id"
+   };
 
 
 

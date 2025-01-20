@@ -31,6 +31,34 @@ Po utworzeniu tablicy użytkownik zobaczy ją na swoim ekranie. Teraz może zacz
 
 ![Ekran z tablicą](https://github.com/MarekBiz/Kanban/blob/main/images/widok%20stworzonej%20tablicy.png)
 
+## Widok środka tablicy
+
+Widok zawierający szczegóły tablicy, gdzie użytkownik może zarządzać zadaniami. Można tutaj przeglądać karty zadań i przeciągać je między kolumnami.
+
+![Widok środka tablicy](https://github.com/MarekBiz/Kanban/blob/main/images/widok%20srodka%20tablicy.png)
+
+## Widok tablicy z dodanymi zadaniami
+
+Widok tablicy, na której znajdują się już dodane zadania. Użytkownik może teraz przypisać zadania do osób i śledzić ich postęp.
+
+![Tablica z zadaniami](https://github.com/MarekBiz/Kanban/blob/main/images/widok%20tablicy%20z%20zadaniami.png)
+
+## Widok tablicy z telefonu
+
+Ekran aplikacji na urządzeniu mobilnym. Tablica Kanban jest dostosowana do wyświetlania na mniejszych ekranach, co ułatwia zarządzanie zadaniami w podróży.
+
+![Widok tablicy na telefonie](https://github.com/MarekBiz/Kanban/blob/main/images/widok%20z%20telefonu.png)
+
+## Widok zmiany grupy zadania na telefonie
+
+Na tym ekranie użytkownik również może zmienić grupę zadania (tak jak na komputerze poprzez przesunięcie zadania do innej kolumny) oraz na urządzeniu mobilnym poprzez specjalny interfejs zoptymalizowany pod kątem dotykowego sterowania.
+
+![Zmiana grupy zadania na telefonie](https://github.com/MarekBiz/Kanban/blob/main/images/widok%20zmiany%20grupy%20zadania%20na%20telefonie.png)
+
+
+
+
+
 
 
 

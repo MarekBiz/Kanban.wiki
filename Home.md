@@ -44,7 +44,6 @@ Dodatkowo, aplikacja integruje **Firebase** do zarządzania kontami użytkownik�
 
 Aby uruchomić aplikację, użyj komendy:
 
-    ```bash
     npm run dev
 
 ## Backend

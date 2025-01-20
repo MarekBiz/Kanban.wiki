@@ -27,6 +27,6 @@ Dodatkowo, aplikacja integruje **Firebase** do zarządzania kontami użytkownik�
    npm install
 
 4. Przy zakładaniu konta na Firebase upewnij się, że zaktualizowałeś konfigurację w pliku firebase.js:
--Znajdź sekcję firebaseConfig w pliku firebase.js.
--Podmień dane na te wygenerowane przez Firebase dla Twojego projektu.
+- **Znajdź sekcję firebaseConfig w pliku firebase.js.**
+- **Podmień dane na te wygenerowane przez Firebase dla Twojego projektu.**
 

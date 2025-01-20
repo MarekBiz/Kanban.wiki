@@ -6,3 +6,5 @@
 2. **Dodawanie zadań**:
    - Kliknij na tablicę, do której chcesz dodać zadanie.
    - Wpisz nazwę zadania i przypisz je do odpowiedniego użytkownika.
+![](https://github.com/MarekBiz/Kanban/blob/main/images/test.png?raw=true)
+

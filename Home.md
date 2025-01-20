@@ -17,3 +17,6 @@ Dodatkowo, aplikacja integruje **Firebase** do zarządzania kontami użytkownik�
 1. Sklonuj repozytorium:
    ```bash
    git clone https://github.com/MarekBiz/Kanban.git
+
+2. Przejdź do katalogu projetku:
+

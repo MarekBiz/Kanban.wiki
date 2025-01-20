@@ -50,8 +50,7 @@ Aby uruchomić aplikację, użyj komendy:
 
 Aby uruchomić symulację backendu za pomocą Firebase Emulator, użyj komendy:
 
-   ```bash
-   npm run fb-emulators
+    npm run fb-emulators
 
 # Konfiguracja Firebase
 

@@ -46,11 +46,19 @@ Aby uruchomić aplikację, użyj komendy:
 
     npm run dev
 
+Strona powinna być dostępna pod adresem:
+
+   http://localhost:5173/
+
 ## Backend
 
 Aby uruchomić symulację backendu za pomocą Firebase Emulator, użyj komendy:
 
     npm run fb-emulators
+
+Strona Firebase powinna być dostępna pod aresem:
+
+   http://127.0.0.1:4000/
 
 # Konfiguracja Firebase
 

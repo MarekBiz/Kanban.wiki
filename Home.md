@@ -5,6 +5,13 @@ Kanban to aplikacja do zarządzania zespołami i projektami, która wspiera orga
 Projekt jest oparty na **Django** jako backend oraz **React** na frontendzie.  
 Dodatkowo, aplikacja integruje **Firebase** do zarządzania kontami użytkowników i danymi.
 
+# Funkcjonalności
+
+- **Rejestracja i logowanie użytkowników.**
+- **Tworzenie tablic Kanban** z możliwością przeciągania i upuszczania zadań.
+- **Przypisywanie zadań do użytkowników.**
+- **Obsługa wielu projektów** jednocześnie.
+
 ---
 
 ## Instalacja

@@ -9,8 +9,9 @@ Dodatkowo, aplikacja integruje **Firebase** do zarządzania kontami użytkownik�
 
 - **Rejestracja i logowanie użytkowników.**
 - **Tworzenie tablic Kanban** z możliwością przeciągania i upuszczania zadań.
-- **Przypisywanie zadań do użytkowników.**
 - **Obsługa wielu projektów** jednocześnie.
+- **Dodawanie i usuwanie tablic**.
+- **Dodawanie i usuwanie zadań**.
 
 ---
 
@@ -36,4 +37,40 @@ Dodatkowo, aplikacja integruje **Firebase** do zarządzania kontami użytkownik�
 4. Przy zakładaniu konta na Firebase upewnij się, że zaktualizowałeś konfigurację w pliku firebase.js:
 - **Znajdź sekcję firebaseConfig w pliku firebase.js.**
 - **Podmień dane na te wygenerowane przez Firebase dla Twojego projektu.**
+
+# Uruchomienie
+
+## Frontend
+
+Aby uruchomić aplikację, użyj komendy:
+
+```bash
+npm run dev
+
+## Backend
+
+Aby uruchomić symulację backendu za pomocą Firebase Emulator, użyj komendy:
+
+```bash
+npm run fb-emulators
+
+# Konfiguracja Firebase
+
+1. **Zarejestruj się w Firebase.**
+2. **Wygeneruj konfigurację Firebase** dla aplikacji webowej.
+3. **Zaktualizuj plik `firebase.js`**, podmieniając istniejący obiekt `firebaseConfig` na dane uzyskane z Firebase.
+
+### Przykładowa konfiguracja:
+
+```javascript
+const firebaseConfig = {
+  apiKey: "your-api-key",
+  authDomain: "your-auth-domain",
+  projectId: "your-project-id",
+  storageBucket: "your-storage-bucket",
+  messagingSenderId: "your-messaging-sender-id",
+  appId: "your-app-id"
+};
+
+
 

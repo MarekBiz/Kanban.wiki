@@ -13,5 +13,28 @@ Ekran rejestracji, na którym użytkownik tworzy nowe konto. Należy podać wyma
 
 ![Widok rejestracji](https://github.com/MarekBiz/Kanban/blob/main/images/ekran%20rejestracji.png)
 
+## Ekran aplikacji bez żadnych tablic
+
+Ekran startowy aplikacji, który pojawia się po zalogowaniu, ale zanim użytkownik utworzy jakiekolwiek tablice. Jest to miejsce, w którym użytkownik może rozpocząć pracę nad organizacją projektów.
+
+![Ekran aplikacji bez tablic](https://github.com/MarekBiz/Kanban/blob/main/images/ekran%20bez%20tablic.png)
+
+## Ekran tworzenia tablicy
+
+Ekran, na którym użytkownik może utworzyć nową tablicę Kanban. Wystarczy wprowadzić nazwę tablicy i kliknąć przycisk "Create Board".
+
+![Ekran tworzenia tablicy](https://github.com/MarekBiz/Kanban/blob/main/images/tworzenie%20tablicy.png)
+
+## Ekran aplikacji ze stworzoną tablicą
+
+Po utworzeniu tablicy użytkownik zobaczy ją na swoim ekranie. Teraz może zacząć dodawać zadania i zarządzać projektem.
+
+![Ekran z tablicą](https://github.com/MarekBiz/Kanban/blob/main/images/widok%20stworzonej%20tablicy.png)
+
+
+
+
+
+
 
 

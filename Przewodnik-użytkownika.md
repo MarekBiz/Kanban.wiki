@@ -1,5 +1,3 @@
-## Przewodnik użytkownika
-
 ## Widok logowania
 
 Ekran logowania, na którym użytkownik może wprowadzić swoje dane, aby uzyskać dostęp do aplikacji. Wprowadź swój e-mail i hasło, aby się zalogować lub skorzystaj z opcji rejestracji, jeśli jeszcze nie masz konta.

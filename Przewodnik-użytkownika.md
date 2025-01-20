@@ -21,7 +21,7 @@ Ekran startowy aplikacji, który pojawia się po zalogowaniu, ale zanim użytkow
 
 ## Ekran tworzenia tablicy
 
-Ekran, na którym użytkownik może utworzyć nową tablicę Kanban. Wystarczy wprowadzić nazwę tablicy i kliknąć przycisk "Create Board".
+Ekran, na którym użytkownik może utworzyć nową tablicę Kanban. Wystarczy wprowadzić nazwę tablicy, kolor przewodni i kliknąć przycisk "Create".
 
 ![Ekran tworzenia tablicy](https://github.com/MarekBiz/Kanban/blob/main/images/tworzenie%20tablicy.png)
 

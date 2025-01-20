@@ -47,6 +47,7 @@ Aby uruchomić aplikację, użyj komendy:
    ```bash
    npm run dev
 
+
 ## Backend
 
 Aby uruchomić symulację backendu za pomocą Firebase Emulator, użyj komendy:
